@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CLOSERA</string>
+    <string name="brand_tagline">أقرب رغم كل المسافات</string>
+    <string name="brand_subtitle">تجربة تواصل هادئة وموثوقة، مصممة لخصوصية حقيقية وتقريب الناس.</string>
+
+    <!-- Common Actions & Navigation -->
+    <string name="action_back">رجوع</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_sign_in">تسجيل الدخول</string>
+    <string name="action_create_account">إنشاء حساب</string>
+    <string name="action_preview_shell">معاينة واجهة التطبيق</string>
+    <string name="action_change_language">اللغة</string>
+    <string name="action_show_password">إظهار كلمة المرور</string>
+    <string name="action_hide_password">إخفاء كلمة المرور</string>
+
+    <!-- Bottom Navigation / Rail -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_conversations">المحادثات</string>
+    <string name="nav_contacts">جهات الاتصال</string>
+    <string name="nav_profile">الملف الشخصي</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">جارٍ تجهيز CLOSERA…</string>
+    <string name="splash_logo_cd">شعار CLOSERA</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_hero_cd">رسم توضيحي يرمز إلى التواصل الإنساني عبر المسافات</string>
+    <string name="welcome_headline">تواصل صادق، بلا ضوضاء.</string>
+    <string name="welcome_body">تطبيق CLOSERA مبني من الأساس ليوفر رسائل هادئة، وصوتًا واضحًا، وخصوصية تُبنى بشفافية.</string>
+    <string name="welcome_foundation_note">بنية التأسيس • خدمات الخادم غير متصلة بعد</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">مرحبًا بعودتك</string>
+    <string name="login_subtitle">سجّل دخولك للوصول إلى محادثاتك وجهات اتصالك فور تفعيل خدمة المصادقة على الخادم.</string>
+    <string name="login_identifier_label">البريد الإلكتروني أو رقم الهاتف</string>
+    <string name="login_identifier_placeholder">name@example.com</string>
+    <string name="login_password_label">كلمة المرور</string>
+    <string name="login_no_account_prompt">جديد في CLOSERA؟</string>
+    <string name="login_forgot_password_note">استعادة الحساب ستتوفر بعد ربط الخادم.</string>
+
+    <!-- Create Account Screen -->
+    <string name="register_title">إنشاء حساب جديد</string>
+    <string name="register_subtitle">أنشئ هويتك في CLOSERA. لا يتم حفظ كلمات المرور كنص صريح أبدًا.</string>
+    <string name="register_display_name_label">الاسم الظاهر</string>
+    <string name="register_display_name_placeholder">الاسم الذي يظهر للآخرين</string>
+    <string name="register_identifier_label">البريد الإلكتروني أو رقم الهاتف</string>
+    <string name="register_password_label">كلمة المرور</string>
+    <string name="register_confirm_password_label">تأكيد كلمة المرور</string>
+    <string name="register_security_promise">ملاحظة أمنية: ستتم المصادقة وإدارة الجلسات عبر خادم موثوق وصلاحيات صارمة.</string>
+    <string name="register_has_account_prompt">لديك حساب بالفعل؟</string>
+
+    <!-- Validation & Honest Backend Messages -->
+    <string name="error_field_required">هذا الحقل مطلوب.</string>
+    <string name="error_identifier_invalid">أدخل بريدًا إلكترونيًا أو رقم هاتف صحيحًا.</string>
+    <string name="error_password_too_short">يجب أن تتكون كلمة المرور من 8 أحرف على الأقل.</string>
+    <string name="error_passwords_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="backend_pending_title">بانتظار ربط الخادم</string>
+    <string name="backend_pending_auth_body">خدمة المصادقة غير متصلة حاليًا. لن يتم محاكاة تسجيل دخول وهمي أو جلسة غير حقيقية.</string>
+    <string name="backend_pending_messaging_body">ستظهر هنا المحادثات الفورية ومشاركة الوسائط والإشعارات فور ربط خدمات الخادم.</string>
+    <string name="backend_pending_contacts_body">استعراض جهات الاتصال والدعوات يتطلب ربط الخادم والتحقق من الصلاحيات أولًا.</string>
+    <string name="backend_pending_profile_body">سجّل دخولك بعد ربط الخادم لعرض بيانات ملفك الشخصي وتحديثها.</string>
+    <string name="backend_pending_action_snackbar">يتطلب هذا الإجراء ربط الخادم في مرحلة التطوير القادمة.</string>
+
+    <!-- Main Home Screen -->
+    <string name="home_greeting_title">نواة تطبيق CLOSERA</string>
+    <string name="home_preview_badge">معاينة محلية • غير مسجل الدخول</string>
+    <string name="home_session_card_title">حالة الحساب والجلسة</string>
+    <string name="home_session_card_body">أنت تستعرض واجهة التطبيق محليًا الآن. تم تجهيز عقود المصادقة والمزامنة لمرحلة ربط الخادم.</string>
+    <string name="home_quick_actions">وصول سريع</string>
+    <string name="home_roadmap_title">جاهزية بنية التواصل المستقبلية</string>
+    <string name="home_roadmap_messaging">المحادثات الفورية والمجموعات</string>
+    <string name="home_roadmap_messaging_sub">واجهات المستودعات جاهزة • بانتظار المزامنة</string>
+    <string name="home_roadmap_e2ee">التشفير التام (E2EE)</string>
+    <string name="home_roadmap_e2ee_sub">غير مفعّل بعد • مخصص لبروتوكول تشفير معتمد</string>
+    <string name="home_roadmap_calls">المكالمات الصوتية والمرئية</string>
+    <string name="home_roadmap_calls_sub">بانتظار الخادم ومراجعة التوفر القانوني حسب الدولة</string>
+    <string name="home_roadmap_media">الرسائل الصوتية والملفات والإشعارات</string>
+    <string name="home_roadmap_media_sub">عقود التخزين والتنبيهات جاهزة • دعم الشبكات الضعيفة مخطط له</string>
+
+    <!-- Conversations Screen -->
+    <string name="conversations_title">المحادثات</string>
+    <string name="conversations_search_hint">ابحث في المحادثات</string>
+    <string name="conversations_filter_all">الكل</string>
+    <string name="conversations_filter_unread">غير مقروءة</string>
+    <string name="conversations_filter_groups">المجموعات</string>
+    <string name="conversations_empty_title">لا توجد محادثات بعد</string>
+    <string name="conversations_empty_body">ستتزامن محادثاتك الفردية والجماعية هنا بمجرد ربط خدمات المراسلة بالخادم.</string>
+    <string name="conversations_new_cd">محادثة جديدة</string>
+
+    <!-- Contacts Screen -->
+    <string name="contacts_title">جهات الاتصال</string>
+    <string name="contacts_search_hint">ابحث في جهات الاتصال</string>
+    <string name="contacts_empty_title">قائمة جهات الاتصال فارغة</string>
+    <string name="contacts_empty_body">الأشخاص الذين تتواصل معهم عبر CLOSERA سيظهرون هنا مع ضوابط خصوصية صارمة.</string>
+    <string name="contacts_add_action">إضافة جهة اتصال</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_guest_name">وضع المعاينة</string>
+    <string name="profile_guest_handle">غير مصادق عليه بعد</string>
+    <string name="profile_security_title">الشفافية الأمنية والخصوصية</string>
+    <string name="profile_security_body">لا يتم تخزين أي كلمات مرور نصية على الجهاز، ولا ندّعي وجود تشفير تام إلا بعد تطبيقه ببروتوكول موثوق.</string>
+    <string name="profile_open_settings">فتح الإعدادات</string>
+    <string name="profile_open_language">لغة التطبيق</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_section_security">الأمان والخصوصية</string>
+    <string name="settings_section_communication">خدمات التواصل</string>
+    <string name="settings_section_account">الحساب</string>
+    <string name="settings_language_title">اللغة</string>
+    <string name="settings_language_ar_value">العربية</string>
+    <string name="settings_language_en_value">English</string>
+    <string name="settings_theme_title">المظهر العام</string>
+    <string name="settings_theme_value">هوية CLOSERA (تلقائي حسب النظام)</string>
+    <string name="settings_e2ee_title">حالة التشفير</string>
+    <string name="settings_e2ee_value">بانتظار دمج بروتوكول معتمد (غير مفعّل حاليًا)</string>
+    <string name="settings_calls_title">المكالمات الصوتية والمرئية</string>
+    <string name="settings_calls_value">تخضع للمراجعة القانونية المحلية وربط الخادم</string>
+    <string name="settings_notifications_title">الإشعارات الفورية</string>
+    <string name="settings_notifications_value">بانتظار تهيئة خادم المراسلة</string>
+    <string name="settings_sign_in_title">تسجيل الدخول أو إنشاء حساب</string>
+    <string name="settings_sign_in_subtitle">الانتقال إلى شاشات الحساب</string>
+    <string name="settings_version_label">الإصدار 1.0 • البنية التأسيسية</string>
+
+    <!-- Language Selection Screen -->
+    <string name="language_title">اختر اللغة</string>
+    <string name="language_subtitle">اختر لغة واجهة CLOSERA بشكل مستقل عن لغة النظام.</string>
+    <string name="language_arabic_name">العربية</string>
+    <string name="language_arabic_desc">اللغة الافتراضية • دعم كامل من اليمين إلى اليسار (RTL)</string>
+    <string name="language_english_name">English</string>
+    <string name="language_english_desc">اتجاه من اليسار إلى اليمين (LTR)</string>
+    <string name="language_active_badge">مفعّلة</string>
+    <string name="language_saved_note">يتم حفظ اختيار اللغة محليًا على هذا الجهاز.</string>
+</resources>

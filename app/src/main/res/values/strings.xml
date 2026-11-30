@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CLOSERA</string>
+    <string name="brand_tagline">Closer across every distance</string>
+    <string name="brand_subtitle">Thoughtful, privacy-first communication built for real human connection.</string>
+
+    <!-- Common Actions & Navigation -->
+    <string name="action_back">Back</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_save">Save</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_create_account">Create account</string>
+    <string name="action_preview_shell">Preview app shell</string>
+    <string name="action_change_language">Language</string>
+    <string name="action_show_password">Show password</string>
+    <string name="action_hide_password">Hide password</string>
+
+    <!-- Bottom Navigation / Rail -->
+    <string name="nav_home">Home</string>
+    <string name="nav_conversations">Chats</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">Preparing CLOSERA…</string>
+    <string name="splash_logo_cd">CLOSERA emblem</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_hero_cd">Illustration of people connected across distances</string>
+    <string name="welcome_headline">Meaningful connection, without the noise.</string>
+    <string name="welcome_body">CLOSERA is designed from the ground up for calm messaging, clear voice, and honest privacy.</string>
+    <string name="welcome_foundation_note">Foundation build • Backend services are not connected yet</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to access your conversations and contacts once backend authentication is enabled.</string>
+    <string name="login_identifier_label">Email or phone number</string>
+    <string name="login_identifier_placeholder">name@example.com</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_no_account_prompt">New to CLOSERA?</string>
+    <string name="login_forgot_password_note">Account recovery will be available after backend setup.</string>
+
+    <!-- Create Account Screen -->
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">Set up your CLOSERA identity. Passwords are never stored in plaintext.</string>
+    <string name="register_display_name_label">Display name</string>
+    <string name="register_display_name_placeholder">How friends see you</string>
+    <string name="register_identifier_label">Email or phone number</string>
+    <string name="register_password_label">Password</string>
+    <string name="register_confirm_password_label">Confirm password</string>
+    <string name="register_security_promise">Security note: Authentication and encrypted session tokens will run through verified server-side integration.</string>
+    <string name="register_has_account_prompt">Already have an account?</string>
+
+    <!-- Validation & Honest Backend Messages -->
+    <string name="error_field_required">This field is required.</string>
+    <string name="error_identifier_invalid">Enter a valid email address or phone number.</string>
+    <string name="error_password_too_short">Password must be at least 8 characters.</string>
+    <string name="error_passwords_mismatch">Passwords do not match.</string>
+    <string name="backend_pending_title">Awaiting backend connection</string>
+    <string name="backend_pending_auth_body">Authentication is not connected yet. No fake login or account session will be simulated.</string>
+    <string name="backend_pending_messaging_body">Real-time messaging, media sharing, and push notifications will appear here once the backend is connected.</string>
+    <string name="backend_pending_contacts_body">Contact discovery and invitations require backend integration and user authorization first.</string>
+    <string name="backend_pending_profile_body">Sign in after backend integration to load and edit your verified profile.</string>
+    <string name="backend_pending_action_snackbar">This action requires backend integration in a later stage.</string>
+
+    <!-- Main Home Screen -->
+    <string name="home_greeting_title">CLOSERA Foundation</string>
+    <string name="home_preview_badge">Offline Preview • Not signed in</string>
+    <string name="home_session_card_title">Account &amp; session status</string>
+    <string name="home_session_card_body">You are exploring the app shell locally. Sign in and account sync are prepared for future backend integration.</string>
+    <string name="home_quick_actions">Quick access</string>
+    <string name="home_roadmap_title">Communication architecture readiness</string>
+    <string name="home_roadmap_messaging">Real-time messaging &amp; groups</string>
+    <string name="home_roadmap_messaging_sub">Repository contracts ready • Pending sync backend</string>
+    <string name="home_roadmap_e2ee">End-to-end encryption</string>
+    <string name="home_roadmap_e2ee_sub">Not active yet • Reserved for vetted cryptographic protocol</string>
+    <string name="home_roadmap_calls">Voice &amp; video calls</string>
+    <string name="home_roadmap_calls_sub">Pending signaling &amp; regional legal availability review</string>
+    <string name="home_roadmap_media">Voice notes, files &amp; notifications</string>
+    <string name="home_roadmap_media_sub">Storage &amp; FCM contracts prepared • Weak-network resilience planned</string>
+
+    <!-- Conversations Screen -->
+    <string name="conversations_title">Conversations</string>
+    <string name="conversations_search_hint">Search conversations</string>
+    <string name="conversations_filter_all">All</string>
+    <string name="conversations_filter_unread">Unread</string>
+    <string name="conversations_filter_groups">Groups</string>
+    <string name="conversations_empty_title">No conversations yet</string>
+    <string name="conversations_empty_body">Your encrypted threads and group chats will synchronize here once messaging services are connected.</string>
+    <string name="conversations_new_cd">New conversation</string>
+
+    <!-- Contacts Screen -->
+    <string name="contacts_title">Contacts</string>
+    <string name="contacts_search_hint">Search contacts</string>
+    <string name="contacts_empty_title">Contact directory is empty</string>
+    <string name="contacts_empty_body">People you connect with on CLOSERA will appear here with privacy-first access controls.</string>
+    <string name="contacts_add_action">Add contact</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_guest_name">Guest Preview</string>
+    <string name="profile_guest_handle">Not authenticated</string>
+    <string name="profile_security_title">Privacy &amp; security posture</string>
+    <string name="profile_security_body">No plaintext credentials are stored on device. End-to-end encryption is not claimed until a vetted protocol is integrated.</string>
+    <string name="profile_open_settings">Open settings</string>
+    <string name="profile_open_language">App language</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_security">Security &amp; Privacy</string>
+    <string name="settings_section_communication">Communication Services</string>
+    <string name="settings_section_account">Account</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_ar_value">العربية</string>
+    <string name="settings_language_en_value">English</string>
+    <string name="settings_theme_title">Visual theme</string>
+    <string name="settings_theme_value">CLOSERA Warm Horizon (System light/dark)</string>
+    <string name="settings_e2ee_title">Encryption status</string>
+    <string name="settings_e2ee_value">Pending vetted protocol integration (not yet active)</string>
+    <string name="settings_calls_title">Voice &amp; video calling</string>
+    <string name="settings_calls_value">Subject to regional legal availability &amp; backend setup</string>
+    <string name="settings_notifications_title">Push notifications</string>
+    <string name="settings_notifications_value">Awaiting messaging backend configuration</string>
+    <string name="settings_sign_in_title">Sign in or create account</string>
+    <string name="settings_sign_in_subtitle">Return to authentication options</string>
+    <string name="settings_version_label">Version 1.0 • Foundation</string>
+
+    <!-- Language Selection Screen -->
+    <string name="language_title">Choose language</string>
+    <string name="language_subtitle">Select your preferred CLOSERA interface language independently from your device settings.</string>
+    <string name="language_arabic_name">العربية</string>
+    <string name="language_arabic_desc">Default language • Full right-to-left (RTL) layout</string>
+    <string name="language_english_name">English</string>
+    <string name="language_english_desc">Left-to-right (LTR) layout</string>
+    <string name="language_active_badge">Active</string>
+    <string name="language_saved_note">Language preference is saved locally on this device.</string>
+</resources>

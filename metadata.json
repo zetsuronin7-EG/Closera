@@ -1,0 +1,8 @@
+{
+  "name": "CLOSERA",
+  "description": "CLOSERA — A secure, bilingual (Arabic & English) native Android communication app designed to bring people closer across distances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
